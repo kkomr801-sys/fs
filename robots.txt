@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kkomr801-sys.github.io/fengs/sitemap.xml
+Sitemap: https://kkomr801-sys.github.io/fs/sitemap.xml
