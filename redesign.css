@@ -1,0 +1,18 @@
+/* FS 大改版預覽：深綠+橘，取代粉紅泡泡彩虹風。顏色取自品牌/簡報深綠#006B73 橘#F96D00 */
+:root{--pink:#006b73!important;--pink-light:#bfe3e6!important;--pink-pale:#f4f7f5!important;--yellow:#f96d00!important;--yellow-light:#ffe8d6!important;--mint:#0a8a94!important;--mint-light:#c7ecef!important;--mint-pale:#eef7f7!important;--orange:#f96d00!important;--orange-light:#ffd9bd!important;--purple:#006b73!important;--purple-light:#d7ecec!important;--blue:#006b73!important;--blue-light:#d7ecec!important;--ink:#14201f!important;--gray:#5b6b69!important;--light:#f4f7f5!important;--shadow:0 2px 14px rgba(0,60,64,.08)!important;--shadow-hover:0 8px 28px rgba(0,60,64,.14)!important;--radius:14px!important;--radius-sm:10px!important}
+body{font-family:'Noto Sans TC',sans-serif!important;background:#f4f7f5!important;cursor:auto!important}
+#cur,#cur2,.bubbles{display:none!important}
+.top-banner{background:#003c40!important;animation:none!important}
+.banner-scroll{animation-duration:32s!important}
+nav{border-radius:0!important;box-shadow:0 1px 0 #dde7e4!important}
+.logo-icon,.nav-cta,.btn-cute.primary,.hero-phone-card .phone-icon{background:#f96d00!important;animation:none!important;box-shadow:none!important}
+.nav-logo span,.hero-title .line2{background:none!important;-webkit-text-fill-color:#006b73!important;color:#006b73!important}
+.btn-cute{border-radius:10px!important}
+.btn-cute.secondary{color:#006b73!important;border-color:#006b73!important}
+.btn-cute.mint{background:#006b73!important;box-shadow:none!important}
+.float-card{animation:none!important;border:1px solid #dde7e4!important}
+.float-card .card-num{color:#006b73!important}
+.hero-tag{background:#ffe8d6!important;color:#9a4200!important}
+a:focus-visible,button:focus-visible{outline:3px solid #f96d00;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:760px){.hero{grid-template-columns:1fr!important;padding:36px 18px 48px!important}.nav-links{display:none!important}}
