@@ -635,7 +635,22 @@ footer{background:var(--ink);padding:48px 24px 80px;}
   gtag('js', new Date());
   gtag('config', 'AW-18385022040');
 </script>
-<link rel="stylesheet" href="redesign.css"></head>
+<link rel="stylesheet" href="redesign.css"><!-- conversion tracking: phone + LINE clicks -->
+<script>
+gtag('config', 'AW-18088168203');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a');
+  if (!a) return;
+  var href = a.getAttribute('href') || '';
+  var onclick = a.getAttribute('onclick') || '';
+  if (href.indexOf('tel:0970677938') === 0) {
+    gtag('event', 'conversion', {'send_to': 'AW-18088168203/qGZ2CNyj2NccEIuWjrFD'});
+  } else if (href.indexOf('lin.ee/') !== -1 || onclick.indexOf('openLINE') !== -1) {
+    gtag('event', 'conversion', {'send_to': 'AW-18088168203/JRPtCN-j2NccEIuWjrFD'});
+  }
+}, true);
+</script>
+</head>
 <body>
 <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;">鳳信套房網路專案｜房東專屬優惠｜高雄台灣大寬頻</h1>
 <div id="cur"></div>

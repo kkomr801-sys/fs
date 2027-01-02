@@ -1,22 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-<script>
-window.addEventListener('load', function () {
-document.querySelectorAll('a[href*="tel:"]').forEach(function (e) {
-e.addEventListener('click', function (e) {
-gtag('event', 'conversion', { 'send_to': 'AW-18088168203/qGZ2CNyj2NccEIuWjrFD' });
-});
-});
-
-document.querySelectorAll('a[onclick="openLINE();return false"]').forEach(function (e) {
-e.addEventListener('click', function (e) {
-gtag('event', 'conversion', { 'send_to': 'AW-18088168203/JRPtCN-j2NccEIuWjrFD' });
-});
-});
-});
-</script>
-
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18088168203"></script>
 <script>
@@ -344,7 +328,22 @@ footer{background:var(--ink);padding:48px 24px 80px;}
   gtag('js', new Date());
   gtag('config', 'AW-18385022040');
 </script>
-<link rel="stylesheet" href="redesign.css"></head>
+<link rel="stylesheet" href="redesign.css"><!-- conversion tracking: phone + LINE clicks -->
+<script>
+gtag('config', 'AW-18088168203');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a');
+  if (!a) return;
+  var href = a.getAttribute('href') || '';
+  var onclick = a.getAttribute('onclick') || '';
+  if (href.indexOf('tel:0970677938') === 0) {
+    gtag('event', 'conversion', {'send_to': 'AW-18088168203/qGZ2CNyj2NccEIuWjrFD'});
+  } else if (href.indexOf('lin.ee/') !== -1 || onclick.indexOf('openLINE') !== -1) {
+    gtag('event', 'conversion', {'send_to': 'AW-18088168203/JRPtCN-j2NccEIuWjrFD'});
+  }
+}, true);
+</script>
+</head>
 <body>
 <div id="cur"></div>
 <div id="cur2"></div>
